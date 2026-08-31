@@ -257,3 +257,4 @@ $discard,site=pinterest.com
 $discard,site=pinterest.co.uk
 $discard,site=pinterest.ca
 $discard,site=pinterest.com.au
+^https?://[^/]*\.edu/$discard
