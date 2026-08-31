@@ -1,0 +1,259 @@
+! name: Deep Surface Web
+! description: Prioritises obscure, independent, archival results
+! public: false
+! author: trssstn
+
+! ========================================================================
+! 01 - SMALL WEB / PERSONAL HOSTING
+! ========================================================================
+
+$boost=9,site=neocities.org
+
+$boost=8,site=tilde.club
+$boost=8,site=tilde.town
+$boost=8,site=tilde.team
+$boost=8,site=sdf.org
+
+$boost=7,site=github.io
+$boost=7,site=gitlab.io
+$boost=7,site=codeberg.page
+
+$boost=6,site=write.as
+$boost=6,site=bearblog.dev
+$boost=6,site=mataroa.blog
+$boost=6,site=micro.blog
+
+$boost=5,site=wordpress.com
+$boost=5,site=blogspot.com
+
+! ========================================================================
+! 02 - PERSONAL HOMEPAGE / UNIX WEB HOSTING SIGNALS
+! ========================================================================
+
+/~*$boost=10
+
+/users/$boost=5
+/people/$boost=6
+/homepage/$boost=8
+/homepages/$boost=8
+/personal/$boost=7
+/members/$boost=5
+
+! ========================================================================
+! 03 - OLD WEB / INTERNET ARCHAEOLOGY
+! ========================================================================
+
+/webring/$boost=10
+/webrings/$boost=10
+
+/links.html$boost=9
+/links.htm$boost=9
+/links/$boost=7
+
+/bookmarks/$boost=7
+/favorites/$boost=6
+/favourites/$boost=6
+
+/archive/$boost=8
+/archives/$boost=8
+
+/old/$boost=7
+/legacy/$boost=7
+
+/mirror/$boost=7
+/mirrors/$boost=7
+
+/pub/$boost=6
+/misc/$boost=5
+/stuff/$boost=5
+
+! ========================================================================
+! 04 - PERSONAL WRITING / DIGITAL GARDENS
+! ========================================================================
+
+/blog/$boost=6
+/journal/$boost=7
+/diary/$boost=8
+
+/essays/$boost=8
+/essay/$boost=6
+
+/notes/$boost=8
+/notebook/$boost=8
+
+/writing/$boost=7
+/thoughts/$boost=7
+/musings/$boost=7
+
+/garden/$boost=7
+/digital-garden/$boost=9
+
+/commonplace/$boost=7
+
+/now/$boost=5
+/uses/$boost=5
+
+! ========================================================================
+! 05 - TECHNICAL / DOCUMENTATION / SOFTWARE
+! ========================================================================
+
+/docs/$boost=6
+/documentation/$boost=7
+
+/manual/$boost=7
+/manuals/$boost=7
+
+/howto/$boost=6
+
+/projects/$boost=7
+
+/software/$boost=6
+
+/src/$boost=6
+/source/$boost=5
+/code/$boost=5
+
+/cvs/$boost=7
+/svn/$boost=6
+
+/releases/$boost=5
+
+/changelog/$boost=5
+
+! ========================================================================
+! 06 - MAILING LISTS / DISCUSSION ARCHIVES
+! ========================================================================
+
+/mailman/$boost=9
+/pipermail/$boost=10
+
+/mail-archive/$boost=9
+
+/lists/$boost=7
+/listserv/$boost=8
+
+/mailing-list/$boost=9
+
+/forum/$boost=7
+/forums/$boost=7
+
+/board/$boost=6
+/boards/$boost=6
+
+/bbs/$boost=9
+
+/thread/$boost=5
+/threads/$boost=5
+
+/viewtopic.php$boost=6
+/showthread.php$boost=6
+
+! ========================================================================
+! 07 - HOBBYIST / MAKER / ENTHUSIAST WEB
+! ========================================================================
+
+/hobby/$boost=7
+/hobbies/$boost=7
+
+/workshop/$boost=7
+
+/buildlog/$boost=8
+/build-log/$boost=8
+
+/logbook/$boost=7
+
+/collection/$boost=5
+/collections/$boost=5
+
+/zine/$boost=8
+/zines/$boost=8
+
+/fanzine/$boost=9
+/fanzines/$boost=9
+
+! ========================================================================
+! 09 - LARGE SOCIAL PLATFORMS
+! ========================================================================
+
+$downrank=10,site=facebook.com
+$downrank=10,site=instagram.com
+$downrank=10,site=tiktok.com
+
+$downrank=9,site=x.com
+$downrank=9,site=twitter.com
+
+$downrank=8,site=linkedin.com
+
+$downrank=7,site=threads.net
+
+$downrank=6,site=youtube.com
+
+! ========================================================================
+! 10 - LARGE CONTENT / DISCUSSION PLATFORMS
+! ========================================================================
+
+$downrank=7,site=medium.com
+
+$downrank=6,site=quora.com
+
+$downrank=5,site=reddit.com
+
+$downrank=4,site=stackoverflow.com
+$downrank=4,site=stackexchange.com
+
+$downrank=5,site=substack.com
+
+! ========================================================================
+! 11 - LARGE REFERENCE SITES
+! ========================================================================
+
+$downrank=4,site=wikipedia.org
+
+$downrank=5,site=britannica.com
+
+$downrank=4,site=fandom.com
+
+! ========================================================================
+! 12 - COMMERCIAL / SHOPPING
+! ========================================================================
+
+$downrank=10,site=amazon.com
+$downrank=10,site=amazon.co.uk
+$downrank=10,site=amazon.de
+
+$downrank=10,site=ebay.com
+$downrank=10,site=etsy.com
+
+$downrank=10,site=aliexpress.com
+$downrank=10,site=temu.com
+
+$downrank=9,site=walmart.com
+$downrank=9,site=bestbuy.com
+
+! ========================================================================
+! 13 - SEO HEAVY / MASS MARKET TECH CONTENT
+! ========================================================================
+
+$downrank=9,site=techradar.com
+
+$downrank=8,site=tomsguide.com
+$downrank=8,site=howtogeek.com
+$downrank=8,site=lifewire.com
+$downrank=8,site=makeuseof.com
+$downrank=8,site=digitaltrends.com
+
+$downrank=8,site=geeksforgeeks.org
+
+$downrank=7,site=educba.com
+$downrank=7,site=tutorialspoint.com
+
+$downrank=6,site=w3schools.com
+
+! ========================================================================
+! 14 - HARD EXCLUSIONS
+! ========================================================================
+
+$discard,site=pinterest.com
+$discard,site=pinterest.co.uk
+$discard,site=pinterest.ca
+$discard,site=pinterest.com.au
